@@ -14,3 +14,19 @@ AllCops:
 Rails/StrongParametersExpect:
   # params.expect is Rails 8-only; Fogged 0.4 still supports Rails 7.
   Enabled: false
+
+Rails/ActiveSupportOnLoad:
+  # The associations are available as soon as the gem is required.
+  Exclude:
+    - "lib/fogged/has_many_resources.rb"
+    - "lib/fogged/has_one_resource.rb"
+
+Rails/ThreeStateBooleanColumn:
+  # Applications have copied and run this migration.
+  Exclude:
+    - "db/migrate/20141103143408_create_fogged_resources.rb"
+
+Lint/RedundantCopDisableDirective:
+  # Its directive is needed with a rubocop-github that enables Naming/PredicateMethod.
+  Exclude:
+    - "lib/fogged/storage.rb"
