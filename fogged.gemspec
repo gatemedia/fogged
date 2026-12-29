@@ -16,7 +16,7 @@ Gem::Specification.new do |s|
   s.description = "Fogged provides helpers to use S3 resources more easily within Rails"
   s.license     = "MIT"
 
-  s.required_ruby_version = Gem::Requirement.new(">= 3.4", "< 4.1")
+  s.required_ruby_version = Gem::Requirement.new(">= 3.4", "< 4.2")
 
   s.files = Dir["{app,config,db,lib}/**/*", "CHANGELOG.md", "MIT-LICENSE", "Rakefile", "README.md"]
 

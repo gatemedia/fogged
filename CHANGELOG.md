@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.2
+
+- The gemspec supports Ruby 4.1 (`>= 3.4` and `< 4.2`).
+
 ## 0.4.1
 
 This release follows up on `0.4.0` with review fixes for the modernization
